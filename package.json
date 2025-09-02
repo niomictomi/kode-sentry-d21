@@ -1,0 +1,41 @@
+{
+  "name": "kodesen1",
+  "displayName": "Kodesen1",
+  "description": "AI-powered secure code review tool",
+  "version": "0.0.1",
+  "publisher": "vegal",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:kodesen1.analyzeCode"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "kodesen1.analyzeCode",
+        "title": "Kodesen1: Analyze Code (AI Review)"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "build": "tsc",
+    "newBuild": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/node-fetch": "^2.6.12",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.1",
+    "node-fetch": "^2.7.0"
+  }
+}

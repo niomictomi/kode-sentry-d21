@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# TypeScript build output
+out/
+dist/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Package files
+*.vsix
+
+# Env files
+.env
+
+# Coverage
+coverage/
+
+# npm debug files
+npm-debug.log*
+
+# Others
+*.tgz
